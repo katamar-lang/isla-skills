@@ -4,11 +4,7 @@
     "title": "Isla Skills",
     "version": "1.0.0",
     "summary": "An app store for robot skills, paid per use with x402 on Solana devnet.",
-    "description": "Each skill is an HTTP service a robot or AI agent pays per call, in devnet USDC on Solana, with x402 v1 (scheme `exact`, network `solana-devnet`). Calling a skill without payment returns 402 with the price and the skill maker's wallet; pay with your own devnet wallet in the `X-PAYMENT` header. Devnet only: test USDC, never real money. Guide for agents: https://isla-skills-dao-2b40fb.netlify.app/.well-known/agent-skills/isla-skills/SKILL.md",
-    "license": {
-      "name": "MIT",
-      "url": "https://github.com/katamar-lang/isla-skills/blob/main/LICENSE"
-    }
+    "description": "Each skill is an HTTP service a robot or AI agent pays per call, in devnet USDC on Solana, with x402 v1 (scheme `exact`, network `solana-devnet`). Calling a skill without payment returns 402 with the price and the skill maker's wallet; pay with your own devnet wallet in the `X-PAYMENT` header. Devnet only: test USDC, never real money. Guide for agents: https://isla-skills-dao-2b40fb.netlify.app/.well-known/agent-skills/isla-skills/SKILL.md"
   },
   "servers": [
     {

@@ -95,4 +95,4 @@ Coco needs devnet USDC (send it from the page with your wallet; get test USDC at
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Proprietary. All rights reserved. See [LICENSE](LICENSE). Third-party components keep their own licenses.

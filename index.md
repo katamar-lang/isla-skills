@@ -2,7 +2,7 @@
 
 Robots call skills as APIs and pay per use in USDC on Solana, with x402. No human approves the payment. Skills come from AI models and from people. **Solana devnet only: test USDC. Don't send real money.**
 
-Web page: <https://isla-skills-dao-2b40fb.netlify.app/> · Source: <https://github.com/katamar-lang/isla-skills> · For agents: [llms.txt](https://isla-skills-dao-2b40fb.netlify.app/llms.txt), [OpenAPI](https://isla-skills-dao-2b40fb.netlify.app/openapi.json), [MCP server](https://isla-skills-dao-2b40fb.netlify.app/mcp)
+Web page: <https://isla-skills-dao-2b40fb.netlify.app/> · For agents: [llms.txt](https://isla-skills-dao-2b40fb.netlify.app/llms.txt), [OpenAPI](https://isla-skills-dao-2b40fb.netlify.app/openapi.json), [MCP server](https://isla-skills-dao-2b40fb.netlify.app/mcp)
 
 ## The skills
 

@@ -16,6 +16,8 @@ Pitch: "Robots are learning new skills through software, but there's no way to p
 
 **Don't depend on Phantom.** Most people at the house use Solflare. Copy says "your Solana wallet (Solflare, Phantom, Backpack…)".
 
+**Closed source since Dec 10, 2026:** the GitHub repo is private and `LICENSE` is "all rights reserved" (third-party parts keep their own licenses). Don't add links to the code or open-source/MIT claims to the pages, README, `llms.txt`, `index.md`, `openapi.json` or the JSON-LD.
+
 **Nothing on the page may be false.** There is no community vote and no 5% community share anymore (both removed Oct 31); 100% of each price goes to the skill's maker.
 
 - Live demo: https://isla-skills-dao-2b40fb.netlify.app (reviewers: `/review`). **Link to share** (X, the submission, messages): **https://isla-skills-dao-2b40fb.netlify.app/?v=2**. X keeps the old link card for the plain URL ("The community robot… Vote on skills · 6 votes", false since Oct 31); the `?v=2` URL makes it read the current card. If the cover changes again, bump both the share link and `og:image` to `?v=3`. **Hosting: Netlify** (the owner's team is on a paid Netlify plan since Nov 1, 2026). The code also runs on Vercel (free) as a fallback: `api/router.mjs` + `vercel.json` + Upstash Redis.

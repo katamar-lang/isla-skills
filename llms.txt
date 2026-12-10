@@ -25,7 +25,6 @@ Bodies: Litter Spotter `{"image": "data:image/jpeg;base64,..."}` (5 photos per v
 - [MCP server](https://isla-skills-dao-2b40fb.netlify.app/mcp): Streamable HTTP, read-only tools `list_skills`, `get_skill`, `get_coco_wallet`, `get_usage_stats` ([server card](https://isla-skills-dao-2b40fb.netlify.app/.well-known/mcp/server-card.json))
 - [Agent skill: how to use Isla Skills](https://isla-skills-dao-2b40fb.netlify.app/.well-known/agent-skills/isla-skills/SKILL.md)
 - [Home page as Markdown](https://isla-skills-dao-2b40fb.netlify.app/index.md) and [review page as Markdown](https://isla-skills-dao-2b40fb.netlify.app/review.md) (also served at `/` and `/review` with `Accept: text/markdown`)
-- [Source code](https://github.com/katamar-lang/isla-skills) (MIT)
 
 ## Read-only endpoints
 
